@@ -89,11 +89,6 @@ I'm a Business Intelligence and Data Analysis professional based in Kuwait, serv
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mousa15699&show_icons=true&theme=default&cache_seconds=1800" />
-</p>
 
 ---
 
