@@ -87,7 +87,6 @@ I'm a Business Intelligence and Data Analysis professional based in Kuwait, serv
 | Hospital Operations BI | Full BI system for hospital operations built with SDLC methodology | Power BI, SQL Server | 🔜 Coming Soon |
 | Google Ads Database | Designed and documented a database schema for Google Ads campaign management | SQL, ERD | 🔜 Coming Soon |
 
----
 
 
 ---
