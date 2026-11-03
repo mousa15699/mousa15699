@@ -17,7 +17,7 @@
 I'm a Business Intelligence and Data Analysis professional based in Kuwait, serving clients across **Kuwait, Jordan, and the GCC region**. I work across the full data lifecycle — from raw data ingestion to business-ready insights. My focus is on turning messy, real-world data into decisions that actually move the needle.
 
 - 🔭 Currently building **Moya Solutions** — AI, BI, and optimization consulting for the GCC and Jordan market
-- 🌱 Actively studying across SQL, Python, Power BI, data engineering, ML, and AI
+- 🌱 Actively studying SQL, Python, Power BI, data engineering, ML, and AI
 - 🎯 Specialized in the **GCC and Jordan data landscape** — Arabic/English mixed formats, Gulf and Levant-specific data patterns
 - 💬 Ask me about **data cleaning, BI dashboards, predictive analytics, and automation**
 
