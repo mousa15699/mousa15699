@@ -55,6 +55,19 @@ I'm a Business Intelligence and Data Analysis professional based in Kuwait, serv
 
 ## 📂 Projects
 
+### 🤖 n8n, AI & RAG Projects
+
+**[AI Dental Clinic Agent](https://github.com/mousa15699/n8n-dental-ai-agent)**: a bilingual (EN/AR) AI booking assistant for a dental clinic. One shared Gemini agent serves the website chat and WhatsApp, books appointments through secured Supabase functions, and sends automated reminders. [Live demo](https://demodental-jo.vercel.app)
+
+| Workflow | Description | Tools | Status |
+|----------|-------------|-------|--------|
+| [dental-agent-core](https://github.com/mousa15699/n8n-dental-ai-agent/blob/main/workflows/dental-agent-core.json) | Shared AI agent with memory and 6 tools: list services, check availability, book, view, reschedule and cancel appointments | n8n, Gemini, Supabase | 🟡 In Progress |
+| [dental-chat-web](https://github.com/mousa15699/n8n-dental-ai-agent/blob/main/workflows/dental-chat-web.json) | Website chat widget adapter: receives visitor messages and returns the agent's replies in English or Arabic | n8n, Chat Trigger | ✅ Live |
+| [dental-whatsapp](https://github.com/mousa15699/n8n-dental-ai-agent/blob/main/workflows/dental-whatsapp.json) | WhatsApp adapter: patients book and manage visits from WhatsApp, identified by their verified number | n8n, WhatsApp Business | 🟠 Built, Awaiting Credentials |
+| [dental-reminders-sender](https://github.com/mousa15699/n8n-dental-ai-agent/blob/main/workflows/dental-reminders-sender.json) | Sends queued appointment reminders and recalls every 15 minutes and tracks sent / failed | n8n, PostgreSQL, WhatsApp | 🟠 Built, Awaiting Credentials |
+
+---
+
 ### 🔵 Data Analysis
 
 | Project | Description | Tools | Status |
