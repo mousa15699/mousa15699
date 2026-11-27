@@ -66,6 +66,13 @@ I'm a Business Intelligence and Data Analysis professional based in Kuwait, serv
 | [dental-whatsapp](https://github.com/mousa15699/n8n-dental-ai-agent/blob/main/workflows/dental-whatsapp.json) | WhatsApp adapter: patients book and manage visits from WhatsApp, identified by their verified number | n8n, WhatsApp Business | 🟠 Built, Awaiting Credentials |
 | [dental-reminders-sender](https://github.com/mousa15699/n8n-dental-ai-agent/blob/main/workflows/dental-reminders-sender.json) | Sends queued appointment reminders and recalls every 15 minutes and tracks sent / failed | n8n, PostgreSQL, WhatsApp | 🟠 Built, Awaiting Credentials |
 
+**More n8n & AI automations**
+
+| Project | Description | Tools | Status |
+|---------|-------------|-------|--------|
+| [AI Lead Gen & Outreach](https://github.com/mousa15699/n8n-ai-lead-gen-outreach) | Enriches LinkedIn leads from a Google Sheet, finds work emails, writes personalized cold emails and LinkedIn notes with AI (no invented stats), sends them and tracks every step | n8n, Gemini, Apify, Hunter.io, Google Sheets, Gmail | 🟡 In Progress |
+| [AI Restaurant Ordering Bot](https://github.com/mousa15699/n8n-restaurant-ordering-bot) | Bilingual (EN / Jordanian Arabic) takeaway chatbot: answers from the real menu, takes pickup orders, escalates allergies and complaints to staff, logs errors | n8n, Gemini, Supabase, Google Chat | 🟡 In Progress |
+
 ---
 
 ### 🔵 Data Analysis
