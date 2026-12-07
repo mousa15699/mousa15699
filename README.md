@@ -87,7 +87,7 @@ I'm a Business Intelligence and Data Analysis professional based in Kuwait, serv
 
 | Project | Description | Tools | Status |
 |---------|-------------|-------|--------|
-| Loan Default Prediction | Predicting loan defaults using classification models with full EDA and ML pipeline | Python, Looker Studio, Tableau | 🔜 Coming Soon |
+| Loan Default Prediction | Predicting loan defaults using classification models with full EDA and ML pipeline | Python, Looker Studio | ✅ Complete |
 | Smart Marketing BI | End-to-end ETL + EDA + ML for marketing analytics | Python, Power BI | 🔜 Coming Soon |
 
 ---
